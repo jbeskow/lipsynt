@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lipsynt"
+version = "2.0.0"
+description = "Training-free articulatory lip-sync with controllable articulatory effort"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Jonas Beskow" }]
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+plot = ["matplotlib"]
+recognize = ["torch", "transformers", "librosa", "scipy", "webrtcvad", "phonemizer"]
+test = ["pytest"]
+
+[project.scripts]
+lipsynt = "lipsynt.cli:main"
+lipsynt-recognize = "lipsynt.recognize:main"
+
+[tool.setuptools]
+packages = ["lipsynt"]
+
+[tool.setuptools.package-data]
+lipsynt = ["data/*.csv", "data/*.tsv"]
