@@ -216,3 +216,7 @@ RIGGING.md        rig requirements and adaptation guide
   doi       = {10.1145/3570945.3607289}
 }
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).

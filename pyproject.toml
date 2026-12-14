@@ -7,6 +7,7 @@ name = "lipsynt"
 version = "2.0.0"
 description = "Training-free articulatory lip-sync with controllable articulatory effort"
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.9"
 authors = [{ name = "Jonas Beskow" }]
 dependencies = ["numpy"]
